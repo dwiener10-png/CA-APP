@@ -1,0 +1,9 @@
+{
+  "name": "audio-control-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Earbuds and headphones settings control app",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

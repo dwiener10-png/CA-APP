@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audio Device Control Center</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>Audio Device Control Center</h1>
+        <p>Manage settings for your earbuds and headphones in one place.</p>
+      </header>
+
+      <section class="card">
+        <h2>Device</h2>
+        <div class="device-picker" id="devicePicker" role="tablist" aria-label="Device selector">
+          <button class="device-button active" data-device="earbuds" role="tab" aria-selected="true">Earbuds</button>
+          <button class="device-button" data-device="headphones" role="tab" aria-selected="false">Headphones</button>
+        </div>
+
+        <div class="stats" id="deviceStats" aria-live="polite"></div>
+      </section>
+
+      <section class="card" id="settingsContainer">
+        <h2>Settings</h2>
+        <form id="settingsForm"></form>
+        <div class="card-footer">
+          <button id="resetButton" type="button" class="secondary">Reset to defaults</button>
+          <button id="saveButton" type="button">Save profile</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Quick Features</h2>
+        <div class="quick-grid" id="quickActions"></div>
+      </section>
+    </main>
+
+    <template id="toggleTemplate">
+      <label class="field toggle-field">
+        <span class="field-title"></span>
+        <input type="checkbox" />
+        <span class="toggle-slider"></span>
+      </label>
+    </template>
+
+    <template id="rangeTemplate">
+      <label class="field range-field">
+        <span class="field-title"></span>
+        <input type="range" min="0" max="100" />
+        <span class="field-value"></span>
+      </label>
+    </template>
+
+    <template id="selectTemplate">
+      <label class="field select-field">
+        <span class="field-title"></span>
+        <select></select>
+      </label>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
